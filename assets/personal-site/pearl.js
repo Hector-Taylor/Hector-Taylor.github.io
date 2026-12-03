@@ -14,12 +14,12 @@
   gl.getExtension('OES_standard_derivatives');
 
   const PRESET = {
-    points: 6, force: 2.4, rotation: 4.5, swirlFreq: 12, speed: 0.55, zoom: 1,
+    points: 5, force: 2.2, rotation: 3.4, swirlFreq: 10, speed: 0.28, zoom: 1,
     strength: 0.38, ambient: 0.5, offset: 1.3, radius: 1, normalScale: 0.01,
     specLow: 0.92, specHigh: 1.05, cycleSpeed: 0, cycleAmount: 0, gain: 1, gamma: 1.4,
     contrast: 1, brightness: 0, posterize: 32, posterizeMix: 0, grain: 0.012,
-    warp: 0, warpScale: 2, kaleido: 0, film: 0.6, filmScale: 2, iso: 0, isoWidth: 1.2, isoMix: 0,
-    aberr: 0.003, breath: 0.9, dither: 0, halftone: 0,
+    warp: 0, warpScale: 2, kaleido: 0, film: 0.5, filmScale: 2, iso: 0, isoWidth: 1.2, isoMix: 0,
+    aberr: 0.0012, breath: 0.35, dither: 0, halftone: 0,
     c1: '#ff9ec4', c2: '#7fe6d2', c3: '#b59bff', bg: '#ffffff', isoColor: '#202321',
   };
 
@@ -145,7 +145,7 @@ void main(){
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let paused = reducedMotion.matches || options.has('still');
   let visible = true, lost = false, frame = 0, previous = 0, elapsed = 20;
-  const mouse = { x: 0.5, y: 0.5, amt: 0, target: 0 };
+  const mouse = { x: 0.5, y: 0.5, tx: 0.5, ty: 0.5, amt: 0, target: 0 };
 
   function draw() {
     if (lost) return;
@@ -172,7 +172,10 @@ void main(){
     if (dt >= 1000 / 30) {
       elapsed += Math.min(dt / 1000, 0.1);
       previous = ts;
-      mouse.amt += (mouse.target - mouse.amt) * 0.06;
+      // Ease slowly toward the cursor so the field drifts rather than jitters.
+      mouse.amt += (mouse.target - mouse.amt) * 0.015;
+      mouse.x += (mouse.tx - mouse.x) * 0.03;
+      mouse.y += (mouse.ty - mouse.y) * 0.03;
       draw();
     }
     frame = requestAnimationFrame(animate);
@@ -186,12 +189,24 @@ void main(){
   const KEY = 'hectortayl-colours';
   let off = false;
   try { off = localStorage.getItem(KEY) === 'off'; } catch (e) { /* storage unavailable */ }
+  // A still of the field, so the switch can wear the shader while the page is plain.
+  let snapped = false;
+  function snapshot() {
+    if (snapped || lost) return;
+    try {
+      draw();
+      root.style.setProperty('--pearl-snap', 'url(' + canvas.toDataURL('image/jpeg', 0.72) + ')');
+      snapped = true;
+    } catch (e) { /* the CSS fallback gradient is used instead */ }
+  }
   function applyColours() {
+    snapshot();
     root.classList.toggle('colours-off', off);
     document.querySelectorAll('[data-toggle-colours]').forEach(b => {
       b.textContent = off ? b.dataset.off : b.dataset.on;
       b.setAttribute('aria-pressed', String(off));
     });
+    document.querySelectorAll('[data-colour-text]').forEach(t => { t.textContent = off ? t.dataset.off : t.dataset.on; });
     paused = off || reducedMotion.matches || options.has('still');
     sync();
     if (!off) draw();
@@ -205,9 +220,9 @@ void main(){
   window.addEventListener('pointermove', e => {
     if (paused || e.pointerType !== 'mouse') return;
     const b = { left: 0, top: 0, width: window.innerWidth, height: window.innerHeight };
-    mouse.x = ((e.clientX - b.left) / b.width - 0.5) * (b.width / b.height) + 0.5;
-    mouse.y = 1 - (e.clientY - b.top) / b.height;
-    mouse.target = 1.3;
+    mouse.tx = ((e.clientX - b.left) / b.width - 0.5) * (b.width / b.height) + 0.5;
+    mouse.ty = 1 - (e.clientY - b.top) / b.height;
+    mouse.target = 0.35;
   });
   document.addEventListener('pointerleave', () => { mouse.target = 0; });
   window.addEventListener('resize', resize);

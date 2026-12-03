@@ -40,12 +40,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .cover .hint { margin: 0; font-size: 14px; color: var(--ink-soft); }
 
 /* Intro */
-.intro { display: flex; flex-wrap: wrap; gap: 48px; padding-top: 96px; padding-bottom: 64px; }
-.intro .lead { flex: 999 1 600px; display: flex; flex-direction: column; gap: 24px; }
-.intro .lead p { margin: 0; font-family: var(--serif); font-size: clamp(26px, 3.2vw, 40px); line-height: 1.3; }
-.intro .lead p:last-child { color: var(--accent); }
-.currently { flex: 1 1 240px; border-left: 1px solid var(--rule); padding-left: 24px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: var(--ink-soft); }
-.currently .label { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--ink); }
+.intro { padding-top: 96px; padding-bottom: 72px; }
+.intro .lead { max-width: 640px; display: flex; flex-direction: column; gap: 18px; }
+.intro .lead p { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.62; color: var(--ink); }
 
 /* Affiliations */
 .with { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 28px 0; margin-bottom: 72px;
@@ -147,22 +144,24 @@ footer .foot-links a { color: var(--muted); }
 .intro .lead a:hover { color: var(--accent); }
 
 /* Full-page field: a paper veil below the cover keeps small print legible */
-.is-live main { background: linear-gradient(to bottom, rgba(246,244,239,0) 0, rgba(246,244,239,.62) 220px); }
+.is-live main { background: linear-gradient(to bottom, rgba(246,244,239,0) 0, rgba(246,244,239,.74) 160px); }
 .is-live body > footer { background: rgba(246,244,239,.62); max-width: none; padding-left: max(32px, calc((100% - 1200px) / 2 + 32px)); padding-right: max(32px, calc((100% - 1200px) / 2 + 32px)); }
 
-/* Colour toggle */
-.colour-toggle { display: none; font: inherit; cursor: pointer; color: var(--accent); }
-.is-live .colour-toggle { display: inline; }
-.colour-toggle.inline { background: none; border: 0; padding: 0; font-family: inherit; font-size: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; text-decoration-color: rgba(53,71,149,.45); }
-.colour-toggle.inline:hover { color: var(--accent-deep); }
-.colour-toggle.floating { position: fixed; right: 18px; bottom: 18px; z-index: 20; min-height: 40px; padding: 0 16px; border-radius: 999px;
-  border: 1px solid rgba(32,35,33,.18); background: rgba(250,249,245,.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-  font-size: 14px; color: var(--ink); box-shadow: 0 6px 18px -10px rgba(32,35,33,.4); }
-.is-live .colour-toggle.floating { display: inline-flex; align-items: center; }
-.colour-toggle.floating:hover { background: #fffdf8; }
+/* Colour toggle: an inversion. With colours on it is plain paper; with colours off it wears the shader. */
+.colour-toggle { display: none; font: inherit; cursor: pointer; color: var(--ink); border: 1px solid rgba(32,35,33,.22);
+  background: var(--paper); background-size: cover; background-position: center;
+  box-shadow: 0 4px 14px -8px rgba(32,35,33,.35); transition: background-color .4s ease, box-shadow .2s ease; }
+.colours-off .colour-toggle { background-color: transparent;
+  background-image: var(--pearl-snap, radial-gradient(circle at 30% 35%, #fbd3e6, transparent 55%), radial-gradient(circle at 72% 60%, #c7f3ea, transparent 55%), radial-gradient(circle at 50% 90%, #ddd0ff, transparent 60%), #fbfaf6); }
+.colour-toggle:hover { box-shadow: 0 6px 18px -8px rgba(32,35,33,.5); }
 .colour-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.colour-toggle.swatch { display: none; padding: 1px 14px 3px; border-radius: 999px; font-size: inherit; line-height: 1.4; vertical-align: baseline; }
+.colour-toggle.floating { position: fixed; right: 18px; bottom: 18px; z-index: 20; min-height: 40px; padding: 0 16px; border-radius: 999px; font-size: 14px; }
+.is-live .colour-toggle.swatch { display: inline-block; }
+.is-live .colour-toggle.floating { display: inline-flex; align-items: center; }
 .colours-off .field { opacity: 0 !important; }
-.intro .lead .hi { font-size: clamp(22px, 2.4vw, 28px); color: var(--ink-soft); }
+.cover .hi-kicker { margin: 0 0 -6px; font-family: var(--serif); font-style: italic; font-size: clamp(24px, 2.6vw, 34px); color: var(--ink-soft); }
+.cover .colour-note { margin: 6px 0 0; font-size: 16px; color: var(--ink-soft); }
 
 /* Drop-down arms */
 details.arm { border-top: 1px solid var(--ink); padding: 0; display: block; }
