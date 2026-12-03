@@ -24,6 +24,8 @@ jobs:
       run: |
         mkdir -p public
         cp -R index.html assets vite.svg public/
+        cp -R experiment public/
+        cp -R CNAME .nojekyll robots.txt sitemap.xml humans.txt llms.txt public/ 2>/dev/null || true
     - name: Deploy 🚀
       if: github.event_name != 'pull_request'
       uses: JamesIves/github-pages-deploy-action@v4
