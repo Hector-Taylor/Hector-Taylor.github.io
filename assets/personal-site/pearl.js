@@ -147,6 +147,9 @@ void main(){
   let visible = true, lost = false, frame = 0, previous = 0, elapsed = 20;
   const mouse = { x: 0.5, y: 0.5, tx: 0.5, ty: 0.5, amt: 0, target: 0 };
 
+  const KEY = 'hectortayl-colours';
+  let off = false;
+  try { off = localStorage.getItem(KEY) === 'off'; } catch (e) { /* storage unavailable */ }
   function draw() {
     if (lost) return;
     gl.uniform2f(uRes, canvas.width, canvas.height);
@@ -155,7 +158,37 @@ void main(){
     gl.uniform1f(uMouseAmt, mouse.amt);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
+  // With colours off the field keeps running at a tiny size and paints into the switches.
+  const swatches = [];
+  function collectSwatches() {
+    swatches.length = 0;
+    document.querySelectorAll('.swatch-live').forEach(c => {
+      const ctx = c.getContext('2d');
+      if (ctx) swatches.push({ c, ctx });
+    });
+  }
+  function drawSwatches() {
+    draw();
+    const sw = canvas.width, sh = canvas.height;
+    swatches.forEach(({ c, ctx }) => {
+      const r = c.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const d = Math.min(window.devicePixelRatio || 1, 2);
+      const w = Math.round(r.width * d), h = Math.round(r.height * d);
+      if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+      // Cover-fit: crop the field to the switch's shape.
+      const scale = Math.max(w / sw, h / sh);
+      const cw = w / scale, ch = h / scale;
+      ctx.drawImage(canvas, (sw - cw) / 2, (sh - ch) / 2, cw, ch, 0, 0, w, h);
+    });
+  }
   function resize() {
+    if (off) {
+      canvas.width = 240; canvas.height = 120;
+      gl.viewport(0, 0, canvas.width, canvas.height);
+      drawSwatches();
+      return;
+    }
     const b = { width: window.innerWidth, height: window.innerHeight };
     // Bound GPU work: the prism pass samples the field three times.
     const scale = Math.min(window.devicePixelRatio || 1, 1.25, 1200 / b.width, 900 / b.height);
@@ -176,7 +209,7 @@ void main(){
       mouse.amt += (mouse.target - mouse.amt) * 0.015;
       mouse.x += (mouse.tx - mouse.x) * 0.03;
       mouse.y += (mouse.ty - mouse.y) * 0.03;
-      draw();
+      if (off) drawSwatches(); else draw();
     }
     frame = requestAnimationFrame(animate);
   }
@@ -186,39 +219,27 @@ void main(){
     if (!paused && visible && !document.hidden && !lost) frame = requestAnimationFrame(animate);
   }
   // Colour switch: every [data-toggle-colours] button turns the field on or off; the choice is remembered.
-  const KEY = 'hectortayl-colours';
-  let off = false;
-  try { off = localStorage.getItem(KEY) === 'off'; } catch (e) { /* storage unavailable */ }
-  // A still of the field, so the switch can wear the shader while the page is plain.
-  let snapped = false;
-  function snapshot() {
-    if (snapped || lost) return;
-    try {
-      draw();
-      root.style.setProperty('--pearl-snap', 'url(' + canvas.toDataURL('image/jpeg', 0.72) + ')');
-      snapped = true;
-    } catch (e) { /* the CSS fallback gradient is used instead */ }
-  }
   function applyColours() {
-    snapshot();
     root.classList.toggle('colours-off', off);
     document.querySelectorAll('[data-toggle-colours]').forEach(b => {
-      b.textContent = off ? b.dataset.off : b.dataset.on;
+      const label = b.querySelector('.swatch-label') || b;
+      label.textContent = off ? b.dataset.off : b.dataset.on;
       b.setAttribute('aria-pressed', String(off));
     });
     document.querySelectorAll('[data-colour-text]').forEach(t => { t.textContent = off ? t.dataset.off : t.dataset.on; });
-    paused = off || reducedMotion.matches || options.has('still');
+    if (off) mouse.target = 0;
+    paused = reducedMotion.matches || options.has('still');
+    resize();
     sync();
-    if (!off) draw();
   }
   document.querySelectorAll('[data-toggle-colours]').forEach(b => b.addEventListener('click', () => {
     off = !off;
     try { localStorage.setItem(KEY, off ? 'off' : 'on'); } catch (e) { /* storage unavailable */ }
     applyColours();
   }));
-  reducedMotion.addEventListener('change', e => { paused = off || e.matches; sync(); });
+  reducedMotion.addEventListener('change', e => { paused = e.matches; sync(); });
   window.addEventListener('pointermove', e => {
-    if (paused || e.pointerType !== 'mouse') return;
+    if (paused || off || e.pointerType !== 'mouse') return;
     const b = { left: 0, top: 0, width: window.innerWidth, height: window.innerHeight };
     mouse.tx = ((e.clientX - b.left) / b.width - 0.5) * (b.width / b.height) + 0.5;
     mouse.ty = 1 - (e.clientY - b.top) / b.height;
@@ -229,7 +250,7 @@ void main(){
   document.addEventListener('visibilitychange', sync);
   canvas.addEventListener('webglcontextlost', e => { e.preventDefault(); lost = true; cancelAnimationFrame(frame); root.classList.remove('is-live'); });
 
-  resize();
+  collectSwatches();
   root.classList.add('is-live');
   applyColours();
 })();
