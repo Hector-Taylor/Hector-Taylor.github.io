@@ -1,7 +1,13 @@
+/* TEAM */
 Hector Taylor
 Site: https://hectortayl.org/
 Location: Zurich, Switzerland
-Focus: psychedelic science, virtual reality, embodiment, chronic pain, PROZ, research operations, experimental interfaces.
+Focus: psychedelic-induced neuroplasticity, neurotechnology, virtual reality, chronic pain, PROZ.
+Contact: Hector.Taylor@bli.uzh.ch
+Scholar: https://scholar.google.com/citations?user=72Lo9J4AAAAJ
+Are.na: https://www.are.na/h-ec
 GitHub: https://github.com/Hector-Taylor
-LinkedIn: https://ch.linkedin.com/in/hector-taylor-7999b5161
-UZH: https://www.dapp.uzh.ch/en/cfpr/researchgroups/juniorresearchgroups/psychedelic-research-therapy-development/team/taylor.html
+
+/* SITE */
+Last update: 2026-12-03
+Built with: plain HTML, CSS and a WebGL fragment shader. Fonts: Bodoni Moda, Space Grotesk.

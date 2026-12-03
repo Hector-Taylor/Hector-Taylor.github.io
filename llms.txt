@@ -2,18 +2,23 @@
 
 Canonical site: https://hectortayl.org/
 
-Hector Taylor is a Zurich-based PhD candidate working across psychedelic science, virtual reality, embodiment, chronic pain, and public-facing research community work.
+Hector Taylor is a PhD candidate at the University of Zurich (Psychedelic Research and Therapy Development Group, Psychiatric University Hospital Zurich; Biomedical Optics Research Laboratory, University Hospital Zurich). He works at the intersection of neurotechnology and psychedelic-induced neuroplasticity: psychedelics seem to open a window where the brain changes more easily, and his work explores ways to pair that window with signals that nudge it in a therapeutic direction.
 
-Public project themes:
-- Pain and body-specific perception.
-- Psilocybin, virtual reality, and embodied self-binding.
-- Embodied VR translation for chronic pain.
-- State x World x Task methodology.
-- PROZ and public-facing psychedelic-science community infrastructure in Zurich.
-- Hexocortex and AI-assisted research operations.
+Research themes:
+- The body as a best guess: body ownership and multisensory perception under psilocybin in virtual reality.
+- Rewriting pain: embodied VR and psychedelics for chronic pain (SNSF grant 216641).
+- Steering plasticity through neurostimulation: three-factor learning, timed (transcutaneous) vagus nerve stimulation paired with a plasticity-inducing agent.
+- Brain–body coupling: psychedelics, interoception and wearable neurostimulation; SPA-fNIRS.
+- The future of consciousness and behavioral research: psychedelics plus VR as instruments for neurophenomenology; simulated life-changing experiences (awe, the overview effect).
 
-Relevant links:
+Community: co-leads PROZ, the Psychedelic Research Organization of Zurich, which runs free public talks on psychedelic research (https://www.psychedelicresearchzurich.ch).
+
+Contact: Hector.Taylor@bli.uzh.ch
+
+Links:
+- Google Scholar: https://scholar.google.com/citations?user=72Lo9J4AAAAJ
+- Are.na: https://www.are.na/h-ec
 - GitHub: https://github.com/Hector-Taylor
 - LinkedIn: https://ch.linkedin.com/in/hector-taylor-7999b5161
-- UZH/DAPP research bio: https://www.dapp.uzh.ch/en/cfpr/researchgroups/juniorresearchgroups/psychedelic-research-therapy-development/team/taylor.html
-- Alius attendee bio: https://www.aliusresearch.org/attendees.html
+- UZH profile: https://www.dapp.uzh.ch/en/cfpr/researchgroups/juniorresearchgroups/psychedelic-research-therapy-development/team/taylor.html
+- CV: https://hectortayl.org/assets/personal-site/hector-taylor-cv.pdf
