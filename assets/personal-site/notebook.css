@@ -36,7 +36,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .cover .donut { position: absolute; left: 54%; top: 120px; display: flex; align-items: center; gap: 14px; }
 .cover .donut p { margin: 0; mix-blend-mode: multiply; max-width: 210px; font-family: var(--serif); font-style: italic; font-size: 17px; line-height: 1.35; color: var(--ink-soft); }
 .cover .name { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; gap: 14px; padding-bottom: 72px; }
-.cover h1 { margin: 0; mix-blend-mode: multiply; font-family: var(--serif); font-weight: 400; font-size: clamp(72px, 12vw, 176px); line-height: 0.9; letter-spacing: -0.03em; }
+.cover h1 { margin: 0; font-family: var(--serif); font-weight: 400; font-size: clamp(44px, 6vw, 80px); line-height: 1.02; letter-spacing: -0.02em; }
 .cover .hint { margin: 0; font-size: 14px; color: var(--ink-soft); }
 
 /* Intro */
@@ -160,8 +160,7 @@ footer .foot-links a { color: var(--muted); }
 .is-live .colour-toggle.swatch { display: inline-block; }
 .is-live .colour-toggle.floating { display: inline-flex; align-items: center; }
 .colours-off .field { opacity: 0 !important; }
-.cover .hi-kicker { margin: 0 0 -6px; font-family: var(--serif); font-style: italic; font-size: clamp(24px, 2.6vw, 34px); color: var(--ink-soft); }
-.cover .colour-note { margin: 6px 0 0; font-size: 16px; color: var(--ink-soft); }
+.cover .colour-note { margin: 4px 0 0; font-size: 16px; color: var(--ink-soft); }
 
 /* Drop-down arms */
 details.arm { border-top: 1px solid var(--ink); padding: 0; display: block; }
