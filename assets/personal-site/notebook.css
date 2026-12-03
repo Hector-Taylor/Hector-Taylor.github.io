@@ -181,6 +181,7 @@ details.arm > summary:focus-visible { outline: 2px solid var(--accent); outline-
 .arm-inner > .body { flex: 999 1 480px; display: flex; flex-direction: column; gap: 16px; }
 @media (max-width: 760px) { .arm-inner { padding-left: 0; } details.arm > summary { gap: 14px; } details.arm > summary .num { flex-basis: 44px; font-size: 30px; } }
 @media (prefers-reduced-motion: reduce) { details.arm > summary .chev { transition: none; } }
+.intro .lead .pause { margin: 1.3em 0 1.1em; text-align: center; letter-spacing: .6em; color: var(--muted); font-family: var(--serif); font-size: 22px; }
 .intro .lead .aside { font-family: var(--sans); font-size: 14px; color: var(--muted); white-space: nowrap; }
 .cover .colour-note .down { color: var(--ink-soft); text-decoration: none; margin-left: 2px; }
 .cover .colour-note .down:hover { color: var(--accent); }
