@@ -185,3 +185,6 @@ details.arm > summary:focus-visible { outline: 2px solid var(--accent); outline-
 .intro .lead .aside { font-family: var(--sans); font-size: 14px; color: var(--muted); white-space: nowrap; }
 .cover .colour-note .down { color: var(--ink-soft); text-decoration: none; margin-left: 2px; }
 .cover .colour-note .down:hover { color: var(--accent); }
+
+.arm figure svg { overflow: visible; }
+.arm .fig-note { font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--muted); }
