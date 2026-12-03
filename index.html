@@ -4,24 +4,165 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f2efe8" />
-    <meta name="description" content="Cyber donut." />
-    <title>Cyber donut</title>
+    <meta name="description" content="Hector Taylor: psychedelic science, virtual reality and neurotechnology. How far can we take neural plasticity, and what do we shape it into?" />
+    <title>Hector Taylor</title>
     <link rel="canonical" href="https://hectortayl.org/" />
     <link rel="icon" href="./assets/personal-site/mark.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="./assets/personal-site/style.css?v=donut-footer" />
-    <script src="./assets/personal-site/field.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/personal-site/notebook.css?v=2026-11-26" />
+    <script src="./assets/personal-site/pearl.js?v=2026-11-26" defer></script>
   </head>
   <body>
-    <main class="hero" aria-label="Animated cyber donut">
-      <div class="optical-field" aria-hidden="true">
-        <div class="field-fallback"></div>
-        <canvas id="membrane"></canvas>
-      </div>
-      <footer class="donut-footer">
-        <p>cyber donut. idk what the plan is for this website yet</p>
+    <canvas id="pearl" class="field" aria-hidden="true"></canvas>
+    <button type="button" class="colour-toggle floating" data-toggle-colours data-on="colours off" data-off="colours on">colours off</button>
+    <header class="cover" aria-label="Cover">
+      <nav class="wrap" aria-label="Main">
+        <a href="#thinking">things I’m thinking about</a>
+        <a href="#proz">PROZ</a>
+        <a href="#hello">about</a>
         <a href="./assets/personal-site/hector-taylor-cv.pdf?v=2026-09" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span></a>
-      </footer>
+      </nav>
+      <div class="name wrap">
+        <h1>Hector<br />Taylor</h1>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro wrap" aria-label="Introduction">
+        <div class="lead">
+          <p class="hi">Hi, I’m Hector. I hope you like the colours; you can <button type="button" class="colour-toggle inline" data-toggle-colours data-on="turn them off" data-off="turn them back on">turn them off</button> if you want.</p>
+          <p>Here’s a bit about what I work on. Psychedelics seem to <a href="https://doi.org/10.1038/s41586-023-06204-3" target="_blank" rel="noopener">open a window</a> where the brain can change more easily than usual. <a href="https://doi.org/10.1124/pr.118.017160" target="_blank" rel="noopener">Old habits of perception, of how we feel our bodies, of what we believe, loosen up for a while</a>, and <a href="https://doi.org/10.1016/j.celrep.2018.05.022" target="_blank" rel="noopener">neurons get better at rewiring</a>.</p>
+          <p>But nothing promises it settles somewhere good. <a href="https://doi.org/10.1016/j.neuropharm.2022.109398" target="_blank" rel="noopener">Whatever gets practised can entrench all over again</a>, and <a href="https://doi.org/10.1177/0269881118754710" target="_blank" rel="noopener">where things land depends heavily on context</a>. Have you ever doomscrolled while tripping? So I’m curious what happens if we pair that open window with <a href="https://doi.org/10.3389/fncir.2015.00085" target="_blank" rel="noopener">a signal that nudges it in a direction</a>. I’ve been calling this <em>reciprocal potentiation</em>. That’s an engineering problem, an ethical one and a regulatory one all at once, and it gets less hypothetical every year: these substances are edging toward new legal statuses, and they are going to become a different part of modern life. What do we actually want to shape, and who gets to decide?</p>
+        </div>
+        <aside class="currently" aria-label="Currently">
+          <div class="label">currently</div>
+          <div>testing psilocybin and embodiment in VR</div>
+          <div>reviewing the evidence on psychedelics and vagus nerve stimulation</div>
+          <div>rewriting a methods paper on participant state in VR exposure</div>
+          <div>running public talks with PROZ</div>
+        </aside>
+      </section>
+
+      <section id="thinking" class="thinking wrap">
+        <h2>Things I’m thinking about</h2>
+
+        <details class="arm">
+          <summary><span class="num">i.</span><h3>The body as a best guess</h3><span class="chev" aria-hidden="true"></span></summary>
+          <div class="arm-inner">
+          <div class="body">
+            <p>Is that your hand? Body ownership in VR. Hand tracking now gives you a convincing pair of virtual hands. How do we know when one of them has become yours? Does it feel more like your hand, and what changes when it does?</p>
+            <p class="call">Launching Q1 2027. We’re looking for master’s students. <a href="mailto:Hector.Taylor@bli.uzh.ch?subject=Body%20ownership%20project">Drop us a line →</a></p>
+            <p class="refs">Read: <a href="https://doi.org/10.1016/j.cortex.2023.06.019" target="_blank" rel="noopener">Bertoni et al. (2023), The self and the Bayesian brain: testing probabilistic models of body ownership. Cortex</a> <span aria-hidden="true">↗</span></p>
+          </div>
+        </div>
+        </details>
+
+        <details class="arm">
+          <summary><span class="num">ii.</span><h3>Rewriting pain</h3><span class="chev" aria-hidden="true"></span></summary>
+          <div class="arm-inner">
+          <div class="body">
+            <p>Can simulated bodies change how a real body hurts? Pain is partly a story the brain tells about the body, and VR lets us edit what the brain sees.</p>
+            <p class="call">Launching Q3 2027 (god willing).</p>
+            <p class="refs">Read: <a href="https://data.snf.ch/grants/grant/216641" target="_blank" rel="noopener">SNSF Sinergia: Virtual Reality and Psychoplastogens, a synergistic approach for the treatment of chronic pain</a> <span aria-hidden="true">↗</span></p>
+          </div>
+        </div>
+        </details>
+
+        <details class="arm">
+          <summary><span class="num">iii.</span><h3>Steering plasticity through neurostimulation</h3><span class="chev" aria-hidden="true"></span></summary>
+          <div class="arm-inner">
+          <div class="body">
+            <p>Learning seems to need three things at once: a brain that’s allowed to change, a signal saying what to keep, and the right timing between them. Psychedelics turn up the first. Neurostimulation can supply the second, right when it matters.</p>
+            <p>Where might that matter most? My shortlist: motor rehabilitation after stroke, self-regulation for neurodivergent people who want it, and (maybe) supercharged learning in a few select domains.</p>
+            <p class="note">Stay tuned 👀</p>
+            <p class="refs">Read: <a href="https://doi.org/10.3389/fncir.2015.00085" target="_blank" rel="noopener">Frémaux &amp; Gerstner (2016), Neuromodulated spike-timing-dependent plasticity, and theory of three-factor learning rules. Front. Neural Circuits</a> <span aria-hidden="true">↗</span></p>
+          </div>
+          <figure>
+            <svg role="img" aria-label="Three-factor learning: permission, instruction and timing overlap where change sticks" width="300" height="200" viewBox="0 0 300 200" fill="none" stroke="#202321" stroke-width="1.5">
+              <circle cx="70" cy="60" r="44" /><circle cx="140" cy="60" r="44" /><circle cx="105" cy="120" r="44" />
+              <text x="34" y="46" font-family="Space Grotesk, sans-serif" font-size="12" fill="#202321" stroke="none">permission</text>
+              <text x="142" y="46" font-family="Space Grotesk, sans-serif" font-size="12" fill="#202321" stroke="none">instruction</text>
+              <text x="84" y="150" font-family="Space Grotesk, sans-serif" font-size="12" fill="#202321" stroke="none">timing</text>
+              <path d="M106 82 L 200 150" stroke="#354795" /><circle cx="106" cy="82" r="3" fill="#354795" stroke="none" />
+              <text x="190" y="170" font-family="Bodoni Moda, Didot, serif" font-style="italic" font-size="15" fill="#354795" stroke="none">change sticks here</text>
+            </svg>
+            
+          </figure>
+        </div>
+        </details>
+
+        <details class="arm">
+          <summary><span class="num">iv.</span><h3>Brain–body coupling</h3><span class="chev" aria-hidden="true"></span></summary>
+          <div class="arm-inner">
+          <div class="body">
+            <p>Psychedelics shift how brain and body talk to each other. Picture a future form factor: a gentle, non-hallucinogenic plasticity pill, paired with a wearable vagus nerve stimulator, to lift your baseline sense of wellbeing.</p>
+            <p>Think of the people stuck on painkillers, going through withdrawal, or living with chronic pain or plain malaise. Is there something here for reshaping how we process signals from our own bodies?</p>
+            <p class="refs">Read: <a href="https://doi.org/10.1117/1.NPh.10.1.013506" target="_blank" rel="noopener">Scholkmann &amp; Vollenweider (2022), Psychedelics and fNIRS neuroimaging: exploring new opportunities. Neurophotonics</a> <span aria-hidden="true">↗</span></p>
+          </div>
+          <p class="margin">margin note: what is a Fourier transform? your guess is as good as mine. a fun challenge to point our agents at.</p>
+        </div>
+        </details>
+
+        <details class="arm">
+          <summary><span class="num">v.</span><h3>Instruments for consciousness</h3><span class="chev" aria-hidden="true"></span></summary>
+          <div class="arm-inner">
+          <div class="body">
+            <p>Buy the right sensors and the right display, and you can build a state-of-the-art-ish monitoring platform for almost any question in neurophenomenology.</p>
+            <p>So: can psychedelics and VR be combined? Is it hard? Is it worth it? And what questions can we only ask once we do?</p>
+            <p class="refs">Read: <a href="https://www.ingentaconnect.com/content/imp/jcs/1996/00000003/00000004/718" target="_blank" rel="noopener">Varela (1996), Neurophenomenology: a methodological remedy for the hard problem. J. Consciousness Studies</a> <span aria-hidden="true">↗</span></p>
+            <p class="refs">Read: <a href="https://www.nature.com/articles/s41598-017-16316-2" target="_blank" rel="noopener">Suzuki et al. (2017), A deep-dream virtual reality platform for studying altered perceptual phenomenology. Sci. Rep.</a> <span aria-hidden="true">↗</span></p>
+          </div>
+          <p class="margin">short answers: yes, very, I think so. long answers: eventually.</p>
+        </div>
+        </details>
+
+        <details class="arm">
+          <summary><span class="num">vi.</span><h3>Simulated lives</h3><span class="chev" aria-hidden="true"></span></summary>
+          <div class="arm-inner">
+          <div class="body">
+            <p class="lede-q">What would a life-changing experience look like?</p>
+            <p>I don’t know, but I think it’s going to become a big question. As VR closes in on photorealism, we’ll be able to simulate almost anything: achievement, freedom of movement, intimacy, awe.</p>
+            <p>Who is entitled to that? If someone is confined to their bed, is it ethical to give them a simulated life of mobility and freedom? Or to withhold it? Astronauts who see Earth from above often come back changed (the overview effect). My friend Sean Goldy studies awe. Is it crazy to think a simulation could get us there?</p>
+            <p>Thomas Metzinger calls one ingredient <a href="https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00101/full">epistemic innocence</a>: forgetting, for a moment, that you’re in a simulation. I’ve done it. Most of my thinking about where all this is heading gathers here.</p>
+            <p class="refs">Read: <a href="https://doi.org/10.1037/cns0000086" target="_blank" rel="noopener">Yaden et al. (2016), The overview effect: awe and self-transcendent experience in space flight. Psychology of Consciousness</a> <span aria-hidden="true">↗</span></p>
+            <p class="refs">Read: <a href="https://doi.org/10.3389/fpsyg.2017.02351" target="_blank" rel="noopener">Chirico et al. (2018), Designing awe in virtual reality: an experimental study. Front. Psychol.</a> <span aria-hidden="true">↗</span></p>
+          </div>
+          <p class="margin">epistemic innocence, field documentation: pending.</p>
+        </div>
+        </details>
+      </section>
+
+      <section id="proz" class="proz wrap">
+        <h2>PROZ</h2>
+        <div class="proz-body">
+          <p>Alongside the research, I co-lead <a href="https://www.psychedelicresearchzurich.ch" target="_blank" rel="noopener">PROZ</a>, the Psychedelic Research Organization of Zurich. We run free public talks in Zürich on psychedelic research, therapy and society, bringing together researchers, clinicians, philosophers and anyone curious.</p>
+          <p><a href="https://www.psychedelicresearchzurich.ch" target="_blank" rel="noopener">psychedelicresearchzurich.ch ↗</a> · talks are free and open to everyone</p>
+        </div>
+        <div class="proz-photos">
+          <figure class="print"><img src="./assets/personal-site/proz/proz-team.jpg" alt="The PROZ team together after a public talk" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print poster"><img src="./assets/personal-site/proz/poster-milan.jpg" alt="PROZ talk poster: Milan Scheidegger" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print"><img src="./assets/personal-site/proz/proz-milan.jpg" alt="Hector Taylor shaking hands with Milan Scheidegger on stage after his talk" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print"><img src="./assets/personal-site/proz/proz-hall.jpg" alt="A selfie of the PROZ crew walking out of the hall after an event" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print poster"><img src="./assets/personal-site/proz/poster-linda.jpg" alt="PROZ talk poster: Linda Simmler" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print"><img src="./assets/personal-site/proz/proz-alps.jpg" alt="The PROZ group on stage at the ALPS conference" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print"><img src="./assets/personal-site/proz/proz-planning.jpg" alt="PROZ planning meeting, with half the team joining by video call" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+          <figure class="print poster"><img src="./assets/personal-site/proz/poster-sebastian.jpg" alt="PROZ talk poster: Sebastian William Foster" loading="lazy" onerror="this.closest('figure').remove()" /></figure>
+        </div>
+      </section>
+
+      <section id="hello" class="hello wrap">
+        <h2>Hello</h2>
+        <p>I’m a PhD candidate at the University of Zurich, in the Psychedelic Research and Therapy Development Group at the Psychiatric University Hospital Zurich and the Biomedical Optics Research Laboratory at the University Hospital Zurich. I’m developing projects at the intersection of neurotechnology (loosely defined) and <a href="https://doi.org/10.1177/1179069518800508" target="_blank" rel="noopener">psychedelic-induced neuroplasticity</a> (also loosely defined).</p>
+        <p>If any of the above sounds like your kind of problem, whether you’re a student, a lab, a clinic or a funder, write to me at <a href="mailto:Hector.Taylor@bli.uzh.ch">Hector.Taylor@bli.uzh.ch</a>.</p>
+        <p class="links"><a href="./assets/personal-site/hector-taylor-cv.pdf?v=2026-09" target="_blank" rel="noopener">CV ↗</a> <a href="https://scholar.google.com/citations?user=72Lo9J4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a> <a href="https://www.are.na/h-ec" target="_blank" rel="noopener">Are.na ↗</a></p>
+      </section>
     </main>
 
+    <footer class="wrap">
+      <span>© 2026 Hector Taylor · last watered 2 Dec 2026</span>
+      <span class="foot-links"><a href="https://scholar.google.com/citations?user=72Lo9J4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a> <a href="https://www.are.na/h-ec" target="_blank" rel="noopener">Are.na</a> <a href="mailto:Hector.Taylor@bli.uzh.ch">Email</a></span>
+    </footer>
   </body>
 </html>
