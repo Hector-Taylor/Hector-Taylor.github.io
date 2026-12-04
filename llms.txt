@@ -7,8 +7,8 @@ Hector Taylor is a PhD candidate at the University of Zurich (Psychedelic Resear
 Research themes:
 - The body as a best guess: body ownership and multisensory perception under psilocybin in virtual reality.
 - Rewriting pain: embodied VR and psychedelics for chronic pain (SNSF grant 216641).
+- Brain–body coupling: using SPA-fNIRS to study how the nervous system and mind couple, and influence each other, in psychedelic states.
 - Steering plasticity through neurostimulation: three-factor learning, timed (transcutaneous) vagus nerve stimulation paired with a plasticity-inducing agent.
-- Brain–body coupling: psychedelics, interoception and wearable neurostimulation; SPA-fNIRS.
 - The future of consciousness and behavioral research: psychedelics plus VR as instruments for neurophenomenology; simulated life-changing experiences (awe, the overview effect).
 
 Community: co-leads PROZ, the Psychedelic Research Organization of Zurich, which runs free public talks on psychedelic research (https://www.psychedelicresearchzurich.ch).
