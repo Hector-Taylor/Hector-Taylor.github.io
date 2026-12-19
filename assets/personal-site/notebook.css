@@ -65,7 +65,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .arm p { margin: 0; }
 .arm .call { font-weight: 500; }
 .arm .kicker { font-size: 13px; color: var(--muted); margin-bottom: -8px; }
-.arm .lede-q { font-family: var(--serif); font-style: italic; font-size: 20px; }
+.arm .lede-q { font-family: var(--serif); font-style: italic; font-size: 20px; text-wrap: balance; }
 .arm .refs { font-size: 14px; color: var(--muted); padding-top: 6px; border-top: 1px dotted var(--rule); }
 .arm .refs + .refs { border-top: 0; padding-top: 0; margin-top: -10px; }
 .arm .refs a { color: var(--ink-soft); }
@@ -178,7 +178,7 @@ details.arm[open] > summary .chev { transform: rotate(225deg); }
 details.arm > summary:hover h3 { color: var(--accent); }
 details.arm > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .arm-inner { display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 0 0 40px 88px; }
-.arm-inner > .body { flex: 999 1 480px; display: flex; flex-direction: column; gap: 16px; }
+.arm-inner > .body { flex: 999 1 480px; max-width: 68ch; display: flex; flex-direction: column; gap: 16px; }
 @media (max-width: 760px) { .arm-inner { padding-left: 0; } details.arm > summary { gap: 14px; } details.arm > summary .num { flex-basis: 44px; font-size: 30px; } }
 @media (prefers-reduced-motion: reduce) { details.arm > summary .chev { transition: none; } }
 .intro .lead .pause { margin: 1.3em 0 1.1em; text-align: center; letter-spacing: .6em; color: var(--muted); font-family: var(--serif); font-size: 22px; }
