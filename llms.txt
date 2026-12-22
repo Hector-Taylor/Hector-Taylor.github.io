@@ -2,14 +2,14 @@
 
 Canonical site: https://hectortayl.org/
 
-Hector Taylor is a PhD candidate at the University of Zurich (Psychedelic Research and Therapy Development Group, Psychiatric University Hospital Zurich; Biomedical Optics Research Laboratory, University Hospital Zurich). He works at the intersection of neurotechnology and psychedelic-induced neuroplasticity: psychedelics seem to open a window where the brain changes more easily, and his work explores ways to pair that window with signals that nudge it in a therapeutic direction.
+Hector Taylor is a PhD candidate at the University of Zurich (Psychedelic Research and Therapy Development Group, Psychiatric University Hospital Zurich; Biomedical Optics Research Laboratory, University Hospital Zurich). He studies how psychedelics change the way we experience our bodies.
 
-Research themes:
-- The body as a best guess: body ownership and multisensory perception under psilocybin in virtual reality.
-- Rewriting pain: embodied VR and psychedelics for chronic pain (SNSF grant 216641).
-- Brain–body coupling: using SPA-fNIRS to study how the nervous system and mind couple, and influence each other, in psychedelic states.
-- Steering plasticity through neurostimulation: three-factor learning, timed (transcutaneous) vagus nerve stimulation paired with a plasticity-inducing agent.
-- The future of consciousness and behavioral research: psychedelics plus VR as instruments for neurophenomenology; simulated life-changing experiences (awe, the overview effect).
+## Research
+
+- [A virtual body of one’s own](https://hectortayl.org/#ownership) asks how a virtual hand guides reaching and whether it feels like yours under psilocybin and placebo.
+- [What pain relief looks like](https://hectortayl.org/#pain) describes a proposed comparison of two VR experiences under psilocybin for people with chronic pain.
+- [The physiology of tripping](https://hectortayl.org/#physiology) explores brain and body signals during rest and movement using SPA-fNIRS.
+- [A set of settings](https://hectortayl.org/#neurostimulation) explores how the timing of vagus nerve stimulation could influence what we learn.
 
 Community: co-leads PROZ, the Psychedelic Research Organization of Zurich, which runs free public talks on psychedelic research (https://www.psychedelicresearchzurich.ch).
 
