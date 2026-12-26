@@ -9,5 +9,5 @@ Are.na: https://www.are.na/h-ec
 GitHub: https://github.com/Hector-Taylor
 
 /* SITE */
-Last update: 2026-12-03
-Built with: plain HTML, CSS and a WebGL fragment shader. Fonts: Bodoni Moda, Space Grotesk.
+Last update: 2026-12-22
+Built with: HTML, CSS, JavaScript, WebGL and SVG. Typefaces: Iowan Old Style and Newsreader.
